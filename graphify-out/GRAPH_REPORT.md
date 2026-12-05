@@ -1,26 +1,28 @@
 # Graph Report - nepse-portfolio  (2026-12-04)
 
 ## Corpus Check
-- 75 files · ~21,750 words
+- 75 files · ~21,864 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 416 nodes · 722 edges · 23 communities (17 shown, 6 thin omitted)
+- 416 nodes · 723 edges · 26 communities (20 shown, 6 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.74)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e00aa851`
+- Built from commit: `8ade12c3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
+- [[_COMMUNITY_Community 0|Community 0]]
 - [[_COMMUNITY_Portfolio Holdings Views|Portfolio Holdings Views]]
 - [[_COMMUNITY_Playwright Scraper Core|Playwright Scraper Core]]
 - [[_COMMUNITY_Credential Crypto & DB Upsert|Credential Crypto & DB Upsert]]
 - [[_COMMUNITY_Frontend Dependencies|Frontend Dependencies]]
 - [[_COMMUNITY_Project Config & Docs|Project Config & Docs]]
 - [[_COMMUNITY_FastAPI Backend Endpoints|FastAPI Backend Endpoints]]
+- [[_COMMUNITY_Community 7|Community 7]]
 - [[_COMMUNITY_TypeScript Config|TypeScript Config]]
 - [[_COMMUNITY_Purchase Normalization Tests|Purchase Normalization Tests]]
 - [[_COMMUNITY_Supabase Client|Supabase Client]]
@@ -30,6 +32,7 @@
 - [[_COMMUNITY_Vite Config|Vite Config]]
 - [[_COMMUNITY_README|README]]
 - [[_COMMUNITY_Community 21|Community 21]]
+- [[_COMMUNITY_Community 22|Community 22]]
 - [[_COMMUNITY_Community 23|Community 23]]
 - [[_COMMUNITY_Community 24|Community 24]]
 - [[_COMMUNITY_Community 25|Community 25]]
@@ -66,11 +69,15 @@
 - **Scheduled Scrape Flow** — workflows_meroshare_scrape, readme_main_py, readme_playwright_scraper, readme_supabase_postgres [EXTRACTED 0.85]
 - **Portfolio Aggregation** — readme_dashboard_page_tsx, readme_aggregate_portfolio_ts, readme_apply_purchase_costs_ts, readme_portfolio_math [INFERRED 0.75]
 
-## Communities (23 total, 6 thin omitted)
+## Communities (26 total, 6 thin omitted)
+
+### Community 0 - "Community 0"
+Cohesion: 0.17
+Nodes (11): formatDateTime(), ScrapeProgressCard(), ScrapeProgressCardProps, Channel, useScrapeJobRealtime(), UseScrapeJobRealtimeResult, isTerminalScrapeJob(), RefreshResponse (+3 more)
 
 ### Community 1 - "Portfolio Holdings Views"
-Cohesion: 0.07
-Nodes (39): SoldSections(), SoldSectionsProps, CATEGORY_COLORS, CATEGORY_ORDER, formatNpr(), StockDetail(), StockDetailProps, aggregatePortfolio() (+31 more)
+Cohesion: 0.06
+Nodes (39): HoldingsTable(), HoldingsTableProps, PlaceholderMoney(), SoldSections(), SoldSectionsProps, CATEGORY_COLORS, CATEGORY_ORDER, formatNpr() (+31 more)
 
 ### Community 2 - "Playwright Scraper Core"
 Cohesion: 0.06
@@ -92,6 +99,10 @@ Nodes (44): Dependabot Config, aggregatePortfolio.ts, api_app.py, API Endpoints,
 Cohesion: 0.14
 Nodes (28): _bearer_token(), create_scrape_job(), _fernet(), _format_postgrest_error(), health(), mark_job_complete(), mark_job_failed(), MeroshareCredentialsBody (+20 more)
 
+### Community 7 - "Community 7"
+Cohesion: 0.44
+Nodes (6): canonicalPurchaseSource(), isBonusPurchaseSource(), isZeroCostPurchaseSource(), parsePurchaseCsv(), parseQty(), parseRate()
+
 ### Community 8 - "TypeScript Config"
 Cohesion: 0.11
 Nodes (17): compilerOptions, allowImportingTsExtensions, isolatedModules, jsx, lib, module, moduleDetection, moduleResolution (+9 more)
@@ -109,8 +120,12 @@ Cohesion: 0.25
 Nodes (7): compilerOptions, lib, module, moduleResolution, skipLibCheck, target, include
 
 ### Community 21 - "Community 21"
-Cohesion: 0.05
-Nodes (36): AuthContext, AuthContextValue, AuthProvider(), useAuth(), HoldingsTable(), HoldingsTableProps, MeroshareCredentials(), SavedRow (+28 more)
+Cohesion: 0.13
+Nodes (15): AuthContext, AuthContextValue, AuthProvider(), useAuth(), MeroshareCredentials(), SavedRow, PasswordInput(), PasswordInputProps (+7 more)
+
+### Community 22 - "Community 22"
+Cohesion: 0.70
+Nodes (4): formatNpr(), formatSignedNpr(), SummaryCards(), SummaryCardsProps
 
 ### Community 24 - "Community 24"
 Cohesion: 0.40
@@ -124,17 +139,17 @@ Nodes (4): 1. MeroShare portfolio scrape → Supabase, 2. Market-data CSV crons 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ScripAggregate` connect `Portfolio Holdings Views` to `Community 21`?**
-  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Why does `ScraperError` connect `FastAPI Backend Endpoints` to `Playwright Scraper Core`?**
   _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **What connects `FastAPI app: POST /api/meroshare/credentials, POST /refresh (background scraper)`, `Create a realtime-visible scrape job row using the service-role client.`, `Lightweight check for load balancers (e.g. Render health path).` to the rest of the system?**
   _135 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Portfolio Holdings Views` be split into smaller, more focused modules?**
-  _Cohesion score 0.06845238095238096 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05868544600938967 - nodes in this community are weakly interconnected._
 - **Should `Playwright Scraper Core` be split into smaller, more focused modules?**
-  _Cohesion score 0.060041407867494824 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.060455486542443065 - nodes in this community are weakly interconnected._
 - **Should `Credential Crypto & DB Upsert` be split into smaller, more focused modules?**
   _Cohesion score 0.10810810810810811 - nodes in this community are weakly interconnected._
 - **Should `Frontend Dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
+- **Should `Project Config & Docs` be split into smaller, more focused modules?**
+  _Cohesion score 0.05555555555555555 - nodes in this community are weakly interconnected._

@@ -402,7 +402,7 @@
       "label": "_emit_progress()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L70",
+      "source_location": "L72",
       "_origin": "ast",
       "id": "main_emit_progress",
       "community": 2,
@@ -422,7 +422,7 @@
       "label": "_asba_progress_after_scrape()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L83",
+      "source_location": "L85",
       "_origin": "ast",
       "id": "main_asba_progress_after_scrape",
       "community": 2,
@@ -432,7 +432,7 @@
       "label": "login_meroshare()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L102",
+      "source_location": "L104",
       "_origin": "ast",
       "id": "main_login_meroshare",
       "community": 2,
@@ -452,7 +452,7 @@
       "label": "_click_locator()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L217",
+      "source_location": "L219",
       "_origin": "ast",
       "id": "main_click_locator",
       "community": 2,
@@ -462,7 +462,7 @@
       "label": "_ensure_asba_list_page()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L228",
+      "source_location": "L230",
       "_origin": "ast",
       "id": "main_ensure_asba_list_page",
       "community": 2,
@@ -472,7 +472,7 @@
       "label": "_wait_for_asba_apply_form()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L238",
+      "source_location": "L240",
       "_origin": "ast",
       "id": "main_wait_for_asba_apply_form",
       "community": 2,
@@ -482,7 +482,7 @@
       "label": "_click_asba_apply_and_get_form_page()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L244",
+      "source_location": "L246",
       "_origin": "ast",
       "id": "main_click_asba_apply_and_get_form_page",
       "community": 2,
@@ -502,7 +502,7 @@
       "label": "_fill_asba_application_form()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L287",
+      "source_location": "L289",
       "_origin": "ast",
       "id": "main_fill_asba_application_form",
       "community": 2,
@@ -512,7 +512,7 @@
       "label": "apply_asba_ipo_listings()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L348",
+      "source_location": "L350",
       "_origin": "ast",
       "id": "main_apply_asba_ipo_listings",
       "community": 2,
@@ -522,7 +522,7 @@
       "label": "scrape_transactions()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L474",
+      "source_location": "L476",
       "_origin": "ast",
       "id": "main_scrape_transactions",
       "community": 2,
@@ -532,7 +532,7 @@
       "label": "_tx_csv_balance_series()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L542",
+      "source_location": "L544",
       "_origin": "ast",
       "id": "main_tx_csv_balance_series",
       "community": 2,
@@ -562,7 +562,7 @@
       "label": "open_scrips_from_transaction_records()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L580",
+      "source_location": "L582",
       "_origin": "ast",
       "id": "main_open_scrips_from_transaction_records",
       "community": 2,
@@ -572,7 +572,7 @@
       "label": "_find_purchase_script_input()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L590",
+      "source_location": "L592",
       "_origin": "ast",
       "id": "main_find_purchase_script_input",
       "community": 2,
@@ -582,7 +582,7 @@
       "label": "_clear_purchase_input()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L613",
+      "source_location": "L615",
       "_origin": "ast",
       "id": "main_clear_purchase_input",
       "community": 2,
@@ -592,7 +592,7 @@
       "label": "_find_purchase_result_tables()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L635",
+      "source_location": "L637",
       "_origin": "ast",
       "id": "main_find_purchase_result_tables",
       "community": 2,
@@ -602,7 +602,7 @@
       "label": "scrape_purchase_sources()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L677",
+      "source_location": "L679",
       "_origin": "ast",
       "id": "main_scrape_purchase_sources",
       "community": 2,
@@ -612,7 +612,7 @@
       "label": "_portfolio_header_key()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L769",
+      "source_location": "L771",
       "_origin": "ast",
       "id": "main_portfolio_header_key",
       "community": 2,
@@ -622,7 +622,7 @@
       "label": "_portfolio_pick_col()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L773",
+      "source_location": "L775",
       "_origin": "ast",
       "id": "main_portfolio_pick_col",
       "community": 2,
@@ -632,7 +632,7 @@
       "label": "scrape_portfolio_ltp()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L781",
+      "source_location": "L783",
       "_origin": "ast",
       "id": "main_scrape_portfolio_ltp",
       "community": 2,
@@ -642,7 +642,7 @@
       "label": "_purchase_col_index()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L835",
+      "source_location": "L837",
       "_origin": "ast",
       "id": "main_purchase_col_index",
       "community": 2,
@@ -652,7 +652,7 @@
       "label": "_purchase_pick_col()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L840",
+      "source_location": "L842",
       "_origin": "ast",
       "id": "main_purchase_pick_col",
       "community": 2,
@@ -662,7 +662,7 @@
       "label": "_purchase_cell_str()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L848",
+      "source_location": "L850",
       "_origin": "ast",
       "id": "main_purchase_cell_str",
       "community": 2,
@@ -672,7 +672,7 @@
       "label": "_purchase_parse_float()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L860",
+      "source_location": "L862",
       "_origin": "ast",
       "id": "main_purchase_parse_float",
       "community": 2,
@@ -682,7 +682,7 @@
       "label": "_purchase_format_quantity()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L872",
+      "source_location": "L874",
       "_origin": "ast",
       "id": "main_purchase_format_quantity",
       "community": 2,
@@ -692,7 +692,7 @@
       "label": "_purchase_format_rate()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L879",
+      "source_location": "L881",
       "_origin": "ast",
       "id": "main_purchase_format_rate",
       "community": 2,
@@ -702,7 +702,7 @@
       "label": "_canonical_purchase_source()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L883",
+      "source_location": "L885",
       "_origin": "ast",
       "id": "main_canonical_purchase_source",
       "community": 2,
@@ -712,7 +712,7 @@
       "label": "_normalize_purchase_table_df()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L890",
+      "source_location": "L892",
       "_origin": "ast",
       "id": "main_normalize_purchase_table_df",
       "community": 2,
@@ -722,7 +722,7 @@
       "label": "_purchase_tx_date_index()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L964",
+      "source_location": "L966",
       "_origin": "ast",
       "id": "main_purchase_tx_date_index",
       "community": 2,
@@ -732,7 +732,7 @@
       "label": "_purchase_fill_dates_from_transactions()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L987",
+      "source_location": "L989",
       "_origin": "ast",
       "id": "main_purchase_fill_dates_from_transactions",
       "community": 2,
@@ -742,7 +742,7 @@
       "label": "finalize_purchase_sources_rows()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1012",
+      "source_location": "L1014",
       "_origin": "ast",
       "id": "main_finalize_purchase_sources_rows",
       "community": 2,
@@ -752,7 +752,7 @@
       "label": "ScraperError",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1036",
+      "source_location": "L1038",
       "_origin": "ast",
       "id": "main_scrapererror",
       "community": 6,
@@ -772,7 +772,7 @@
       "label": "async_run_scraper()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1040",
+      "source_location": "L1042",
       "_origin": "ast",
       "id": "main_async_run_scraper",
       "community": 2,
@@ -782,7 +782,7 @@
       "label": "async_run_asba_apply()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1242",
+      "source_location": "L1244",
       "_origin": "ast",
       "id": "main_async_run_asba_apply",
       "community": 2,
@@ -792,7 +792,7 @@
       "label": "run_asba_apply()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1319",
+      "source_location": "L1321",
       "_origin": "ast",
       "id": "main_run_asba_apply",
       "community": 2,
@@ -802,7 +802,7 @@
       "label": "run_scraper()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1334",
+      "source_location": "L1336",
       "_origin": "ast",
       "id": "main_run_scraper",
       "community": 2,
@@ -812,7 +812,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "main.py",
-      "source_location": "L1363",
+      "source_location": "L1365",
       "_origin": "ast",
       "id": "main_main",
       "community": 2,
@@ -832,9 +832,9 @@
       "label": "Map ASBA apply progress (roughly 40\u2013100) onto 90\u2013100 after a completed scrape.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L88",
+      "source_location": "L90",
       "_origin": "ast",
-      "id": "main_rationale_88",
+      "id": "main_rationale_90",
       "community": 2,
       "norm_label": "map asba apply progress (roughly 40\u2013100) onto 90\u2013100 after a completed scrape."
     },
@@ -842,9 +842,9 @@
       "label": "Login to MeroShare and return True if successful.      after_login:         \"tra",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L110",
+      "source_location": "L112",
       "_origin": "ast",
-      "id": "main_rationale_110",
+      "id": "main_rationale_112",
       "community": 2,
       "norm_label": "login to meroshare and return true if successful.      after_login:         \"tra"
     },
@@ -852,9 +852,9 @@
       "label": "Click a MeroShare/Angular control; fall back to JS click if actionability fails.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L218",
+      "source_location": "L220",
       "_origin": "ast",
-      "id": "main_rationale_218",
+      "id": "main_rationale_220",
       "community": 2,
       "norm_label": "click a meroshare/angular control; fall back to js click if actionability fails."
     },
@@ -862,9 +862,9 @@
       "label": "Navigate to the ASBA listing index when on an apply sub-route or another page.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L229",
+      "source_location": "L231",
       "_origin": "ast",
-      "id": "main_rationale_229",
+      "id": "main_rationale_231",
       "community": 2,
       "norm_label": "navigate to the asba listing index when on an apply sub-route or another page."
     },
@@ -872,9 +872,9 @@
       "label": "Wait for in-page SPA navigation to the ASBA apply form.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L239",
+      "source_location": "L241",
       "_origin": "ast",
-      "id": "main_rationale_239",
+      "id": "main_rationale_241",
       "community": 2,
       "norm_label": "wait for in-page spa navigation to the asba apply form."
     },
@@ -882,9 +882,9 @@
       "label": "Click Apply and return (page with the form, is_new_tab).     MeroShare usually n",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L249",
+      "source_location": "L251",
       "_origin": "ast",
-      "id": "main_rationale_249",
+      "id": "main_rationale_251",
       "community": 2,
       "norm_label": "click apply and return (page with the form, is_new_tab).     meroshare usually n"
     },
@@ -892,9 +892,9 @@
       "label": "Apply for every IPO listing on the ASBA page. Returns company names applied for.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L357",
+      "source_location": "L359",
       "_origin": "ast",
-      "id": "main_rationale_357",
+      "id": "main_rationale_359",
       "community": 2,
       "norm_label": "apply for every ipo listing on the asba page. returns company names applied for."
     },
@@ -902,9 +902,9 @@
       "label": "Download transactions CSV (Date filter) and return rows as records.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L477",
+      "source_location": "L479",
       "_origin": "ast",
-      "id": "main_rationale_477",
+      "id": "main_rationale_479",
       "community": 2,
       "norm_label": "download transactions csv (date filter) and return rows as records."
     },
@@ -912,9 +912,9 @@
       "label": "Current units per Scrip: last row per symbol after sorting by S.N descending (ne",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L543",
+      "source_location": "L545",
       "_origin": "ast",
-      "id": "main_rationale_543",
+      "id": "main_rationale_545",
       "community": 2,
       "norm_label": "current units per scrip: last row per symbol after sorting by s.n descending (ne"
     },
@@ -922,9 +922,9 @@
       "label": "Scrips with balance > 0 from in-memory transaction rows (same logic as MeroShare",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L581",
+      "source_location": "L583",
       "_origin": "ast",
-      "id": "main_rationale_581",
+      "id": "main_rationale_583",
       "community": 2,
       "norm_label": "scrips with balance > 0 from in-memory transaction rows (same logic as meroshare"
     },
@@ -932,9 +932,9 @@
       "label": "Locate the scrip field on My Purchase Source (name=script or fallbacks).",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L591",
+      "source_location": "L593",
       "_origin": "ast",
-      "id": "main_rationale_591",
+      "id": "main_rationale_593",
       "community": 2,
       "norm_label": "locate the scrip field on my purchase source (name=script or fallbacks)."
     },
@@ -942,9 +942,9 @@
       "label": "Clear scrip field; JS + events for SPA frameworks, then keyboard clear.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L614",
+      "source_location": "L616",
       "_origin": "ast",
-      "id": "main_rationale_614",
+      "id": "main_rationale_616",
       "community": 2,
       "norm_label": "clear scrip field; js + events for spa frameworks, then keyboard clear."
     },
@@ -952,9 +952,9 @@
       "label": "Wait for result tables after Search. Results often load asynchronously; a short",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L636",
+      "source_location": "L638",
       "_origin": "ast",
-      "id": "main_rationale_636",
+      "id": "main_rationale_638",
       "community": 2,
       "norm_label": "wait for result tables after search. results often load asynchronously; a short"
     },
@@ -962,9 +962,9 @@
       "label": "For each scrip, search My Purchase Source; each result table maps to canonical p",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L684",
+      "source_location": "L686",
       "_origin": "ast",
-      "id": "main_rationale_684",
+      "id": "main_rationale_686",
       "community": 2,
       "norm_label": "for each scrip, search my purchase source; each result table maps to canonical p"
     },
@@ -972,9 +972,9 @@
       "label": "Scrape portfolio table and return latest LTP for requested scrips.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L785",
+      "source_location": "L787",
       "_origin": "ast",
-      "id": "main_rationale_785",
+      "id": "main_rationale_787",
       "community": 2,
       "norm_label": "scrape portfolio table and return latest ltp for requested scrips."
     },
@@ -982,9 +982,9 @@
       "label": "Lowercase stripped header -> original column name.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L836",
+      "source_location": "L838",
       "_origin": "ast",
-      "id": "main_rationale_836",
+      "id": "main_rationale_838",
       "community": 2,
       "norm_label": "lowercase stripped header -> original column name."
     },
@@ -992,9 +992,9 @@
       "label": "Map one parsed HTML table to canonical purchase fields (no wide concat).",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L893",
+      "source_location": "L895",
       "_origin": "ast",
-      "id": "main_rationale_893",
+      "id": "main_rationale_895",
       "community": 2,
       "norm_label": "map one parsed html table to canonical purchase fields (no wide concat)."
     },
@@ -1002,9 +1002,9 @@
       "label": "Map (scrip_upper, quantity_str) -> transaction dates (Credit Quantity match).",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L967",
+      "source_location": "L969",
       "_origin": "ast",
-      "id": "main_rationale_967",
+      "id": "main_rationale_969",
       "community": 2,
       "norm_label": "map (scrip_upper, quantity_str) -> transaction dates (credit quantity match)."
     },
@@ -1012,9 +1012,9 @@
       "label": "Canonical purchase rows (no scraped_at column) and scrape timestamp ISO string.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L1016",
+      "source_location": "L1018",
       "_origin": "ast",
-      "id": "main_rationale_1016",
+      "id": "main_rationale_1018",
       "community": 2,
       "norm_label": "canonical purchase rows (no scraped_at column) and scrape timestamp iso string."
     },
@@ -1022,9 +1022,9 @@
       "label": "Raised when the MeroShare scrape cannot complete successfully.",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L1037",
+      "source_location": "L1039",
       "_origin": "ast",
-      "id": "main_rationale_1037",
+      "id": "main_rationale_1039",
       "community": 6,
       "norm_label": "raised when the meroshare scrape cannot complete successfully."
     },
@@ -1032,9 +1032,9 @@
       "label": "Load credentials for user_id, run Playwright scrape, upsert transactions and pur",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L1046",
+      "source_location": "L1048",
       "_origin": "ast",
-      "id": "main_rationale_1046",
+      "id": "main_rationale_1048",
       "community": 2,
       "norm_label": "load credentials for user_id, run playwright scrape, upsert transactions and pur"
     },
@@ -1042,9 +1042,9 @@
       "label": "Load credentials for user_id, log into MeroShare, and apply for IPO listings on",
       "file_type": "rationale",
       "source_file": "main.py",
-      "source_location": "L1248",
+      "source_location": "L1250",
       "_origin": "ast",
-      "id": "main_rationale_1248",
+      "id": "main_rationale_1250",
       "community": 2,
       "norm_label": "load credentials for user_id, log into meroshare, and apply for ipo listings on"
     },
@@ -2118,7 +2118,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_holdingstable",
-      "community": 21,
+      "community": 1,
       "norm_label": "holdingstable.tsx"
     },
     {
@@ -2128,7 +2128,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "components_holdingstable_holdingstableprops",
-      "community": 21,
+      "community": 1,
       "norm_label": "holdingstableprops"
     },
     {
@@ -2138,7 +2138,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "components_holdingstable_formatnpr",
-      "community": 21,
+      "community": 1,
       "norm_label": "formatnpr()"
     },
     {
@@ -2148,7 +2148,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "components_holdingstable_holdingstable",
-      "community": 21,
+      "community": 1,
       "norm_label": "holdingstable()"
     },
     {
@@ -2248,7 +2248,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_placeholdermoney",
-      "community": 21,
+      "community": 1,
       "norm_label": "placeholdermoney.tsx"
     },
     {
@@ -2258,7 +2258,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "components_placeholdermoney_placeholdermoney",
-      "community": 21,
+      "community": 1,
       "norm_label": "placeholdermoney()"
     },
     {
@@ -2288,7 +2288,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_scrapeprogresscard",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapeprogresscard.tsx"
     },
     {
@@ -2298,7 +2298,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "components_scrapeprogresscard_scrapeprogresscardprops",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapeprogresscardprops"
     },
     {
@@ -2308,7 +2308,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "components_scrapeprogresscard_spinner",
-      "community": 21,
+      "community": 0,
       "norm_label": "spinner()"
     },
     {
@@ -2318,7 +2318,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "components_scrapeprogresscard_formatdatetime",
-      "community": 21,
+      "community": 0,
       "norm_label": "formatdatetime()"
     },
     {
@@ -2328,7 +2328,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "components_scrapeprogresscard_scrapeprogresscard",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapeprogresscard()"
     },
     {
@@ -2458,7 +2458,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_summarycards",
-      "community": 21,
+      "community": 22,
       "norm_label": "summarycards.tsx"
     },
     {
@@ -2468,7 +2468,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_summarycards_summarycardsprops",
-      "community": 21,
+      "community": 22,
       "norm_label": "summarycardsprops"
     },
     {
@@ -2478,7 +2478,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "components_summarycards_formatnpr",
-      "community": 21,
+      "community": 22,
       "norm_label": "formatnpr()"
     },
     {
@@ -2488,7 +2488,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "components_summarycards_formatsignednpr",
-      "community": 21,
+      "community": 22,
       "norm_label": "formatsignednpr()"
     },
     {
@@ -2498,7 +2498,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "components_summarycards_summarycards",
-      "community": 21,
+      "community": 22,
       "norm_label": "summarycards()"
     },
     {
@@ -2508,7 +2508,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "hooks_usescrapejobrealtime",
-      "community": 21,
+      "community": 0,
       "norm_label": "usescrapejobrealtime.ts"
     },
     {
@@ -2518,7 +2518,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "hooks_usescrapejobrealtime_channel",
-      "community": 21,
+      "community": 0,
       "norm_label": "channel"
     },
     {
@@ -2528,7 +2528,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "hooks_usescrapejobrealtime_usescrapejobrealtimeresult",
-      "community": 21,
+      "community": 0,
       "norm_label": "usescrapejobrealtimeresult"
     },
     {
@@ -2538,7 +2538,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "hooks_usescrapejobrealtime_usescrapejobrealtime",
-      "community": 21,
+      "community": 0,
       "norm_label": "usescrapejobrealtime()"
     },
     {
@@ -2798,7 +2798,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "lib_mapdbtoportfolio_dbtransactionrow",
-      "community": 21,
+      "community": 1,
       "norm_label": "dbtransactionrow"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "lib_mapdbtoportfolio_dbpurchasesourcerow",
-      "community": 21,
+      "community": 1,
       "norm_label": "dbpurchasesourcerow"
     },
     {
@@ -2818,7 +2818,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "lib_mapdbtoportfolio_dbscripltprow",
-      "community": 21,
+      "community": 1,
       "norm_label": "dbscripltprow"
     },
     {
@@ -2958,7 +2958,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_test",
-      "community": 1,
+      "community": 7,
       "norm_label": "parsepurchasecsv.test.ts"
     },
     {
@@ -2968,7 +2968,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv",
-      "community": 1,
+      "community": 7,
       "norm_label": "parsepurchasecsv.ts"
     },
     {
@@ -2978,7 +2978,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_normalizeheader",
-      "community": 1,
+      "community": 7,
       "norm_label": "normalizeheader()"
     },
     {
@@ -2988,7 +2988,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_parseqty",
-      "community": 1,
+      "community": 7,
       "norm_label": "parseqty()"
     },
     {
@@ -2998,7 +2998,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_parserate",
-      "community": 1,
+      "community": 7,
       "norm_label": "parserate()"
     },
     {
@@ -3008,7 +3008,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_canonicalpurchasesource",
-      "community": 1,
+      "community": 7,
       "norm_label": "canonicalpurchasesource()"
     },
     {
@@ -3018,7 +3018,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_isbonuspurchasesource",
-      "community": 1,
+      "community": 7,
       "norm_label": "isbonuspurchasesource()"
     },
     {
@@ -3028,7 +3028,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_iszerocostpurchasesource",
-      "community": 1,
+      "community": 7,
       "norm_label": "iszerocostpurchasesource()"
     },
     {
@@ -3038,7 +3038,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "lib_parsepurchasecsv_parsepurchasecsv",
-      "community": 1,
+      "community": 7,
       "norm_label": "parsepurchasecsv()"
     },
     {
@@ -3048,7 +3048,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_scrapejobs",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapejobs.ts"
     },
     {
@@ -3058,7 +3058,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "lib_scrapejobs_scrapejobstatus",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapejobstatus"
     },
     {
@@ -3068,7 +3068,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "lib_scrapejobs_scrapejobrow",
-      "community": 21,
+      "community": 0,
       "norm_label": "scrapejobrow"
     },
     {
@@ -3078,7 +3078,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "lib_scrapejobs_refreshresponse",
-      "community": 21,
+      "community": 0,
       "norm_label": "refreshresponse"
     },
     {
@@ -3088,7 +3088,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "lib_scrapejobs_isterminalscrapejob",
-      "community": 21,
+      "community": 0,
       "norm_label": "isterminalscrapejob()"
     },
     {
@@ -3248,7 +3248,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pages_dashboardpage",
-      "community": 21,
+      "community": 1,
       "norm_label": "dashboardpage.tsx"
     },
     {
@@ -3258,7 +3258,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "pages_dashboardpage_matchesfilter",
-      "community": 21,
+      "community": 1,
       "norm_label": "matchesfilter()"
     },
     {
@@ -3268,7 +3268,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "pages_dashboardpage_matchestxrowfilter",
-      "community": 21,
+      "community": 1,
       "norm_label": "matchestxrowfilter()"
     },
     {
@@ -3278,7 +3278,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "pages_dashboardpage_errmsg",
-      "community": 21,
+      "community": 1,
       "norm_label": "errmsg()"
     },
     {
@@ -3288,7 +3288,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "pages_dashboardpage_formattxdate",
-      "community": 21,
+      "community": 1,
       "norm_label": "formattxdate()"
     },
     {
@@ -3298,7 +3298,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "pages_dashboardpage_formatnum",
-      "community": 21,
+      "community": 1,
       "norm_label": "formatnum()"
     },
     {
@@ -3308,7 +3308,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "pages_dashboardpage_formatlastupdated",
-      "community": 21,
+      "community": 1,
       "norm_label": "formatlastupdated()"
     },
     {
@@ -3318,7 +3318,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "pages_dashboardpage_spinner",
-      "community": 21,
+      "community": 1,
       "norm_label": "spinner()"
     },
     {
@@ -3328,7 +3328,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "pages_dashboardpage_dashboardpage",
-      "community": 21,
+      "community": 0,
       "norm_label": "dashboardpage()"
     },
     {
@@ -4907,9 +4907,9 @@
       "source_file": "api_app.py",
       "source_location": "L242",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_app_rationale_242",
-      "target": "api_app_health",
-      "confidence_score": 1.0
+      "target": "api_app_health"
     },
     {
       "relation": "references",
@@ -5004,9 +5004,9 @@
       "source_file": "api_app.py",
       "source_location": "L363",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_app_rationale_363",
-      "target": "api_app_post_refresh",
-      "confidence_score": 1.0
+      "target": "api_app_post_refresh"
     },
     {
       "relation": "references",
@@ -5035,9 +5035,9 @@
       "source_file": "api_app.py",
       "source_location": "L412",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "api_app_rationale_412",
-      "target": "api_app_post_refresh_asba",
-      "confidence_score": 1.0
+      "target": "api_app_post_refresh_asba"
     },
     {
       "relation": "contains",
@@ -5385,9 +5385,9 @@
       "source_file": "main.py",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "main",
-      "target": "main_send_ipo_applied_email",
-      "confidence_score": 1.0
+      "target": "main_send_ipo_applied_email"
     },
     {
       "relation": "contains",
@@ -5526,9 +5526,9 @@
       "source_file": "tests/test_ipo_email.py",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_ipo_email",
-      "target": "main",
-      "confidence_score": 1.0
+      "target": "main"
     },
     {
       "relation": "imports",
@@ -5548,9 +5548,9 @@
       "source_file": "main.py",
       "source_location": "L1305",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "main_async_run_asba_apply",
-      "target": "main_send_ipo_applied_email",
-      "confidence_score": 1.0
+      "target": "main_send_ipo_applied_email"
     },
     {
       "relation": "calls",
@@ -5559,7 +5559,18 @@
       "source_file": "main.py",
       "source_location": "L1223",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "main_async_run_scraper",
+      "target": "main_send_ipo_applied_email"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "main.py",
+      "source_location": "L1426",
+      "weight": 1.0,
+      "source": "main_main",
       "target": "main_send_ipo_applied_email",
       "confidence_score": 1.0
     },
@@ -5569,9 +5580,9 @@
       "source_file": "main.py",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "main_rationale_41",
-      "target": "main_send_ipo_applied_email",
-      "confidence_score": 1.0
+      "target": "main_send_ipo_applied_email"
     },
     {
       "relation": "calls",
@@ -5731,9 +5742,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L88",
+      "source_location": "L90",
       "weight": 1.0,
-      "source": "main_rationale_88",
+      "source": "main_rationale_90",
       "target": "main_asba_progress_after_scrape",
       "confidence_score": 1.0
     },
@@ -5774,9 +5785,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L110",
+      "source_location": "L112",
       "weight": 1.0,
-      "source": "main_rationale_110",
+      "source": "main_rationale_112",
       "target": "main_login_meroshare",
       "confidence_score": 1.0
     },
@@ -5916,9 +5927,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L218",
+      "source_location": "L220",
       "weight": 1.0,
-      "source": "main_rationale_218",
+      "source": "main_rationale_220",
       "target": "main_click_locator",
       "confidence_score": 1.0
     },
@@ -5937,9 +5948,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L229",
+      "source_location": "L231",
       "weight": 1.0,
-      "source": "main_rationale_229",
+      "source": "main_rationale_231",
       "target": "main_ensure_asba_list_page",
       "confidence_score": 1.0
     },
@@ -5958,9 +5969,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L239",
+      "source_location": "L241",
       "weight": 1.0,
-      "source": "main_rationale_239",
+      "source": "main_rationale_241",
       "target": "main_wait_for_asba_apply_form",
       "confidence_score": 1.0
     },
@@ -5990,9 +6001,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L249",
+      "source_location": "L251",
       "weight": 1.0,
-      "source": "main_rationale_249",
+      "source": "main_rationale_251",
       "target": "main_click_asba_apply_and_get_form_page",
       "confidence_score": 1.0
     },
@@ -6044,9 +6055,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L357",
+      "source_location": "L359",
       "weight": 1.0,
-      "source": "main_rationale_357",
+      "source": "main_rationale_359",
       "target": "main_apply_asba_ipo_listings",
       "confidence_score": 1.0
     },
@@ -6065,9 +6076,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L477",
+      "source_location": "L479",
       "weight": 1.0,
-      "source": "main_rationale_477",
+      "source": "main_rationale_479",
       "target": "main_scrape_transactions",
       "confidence_score": 1.0
     },
@@ -6086,9 +6097,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L543",
+      "source_location": "L545",
       "weight": 1.0,
-      "source": "main_rationale_543",
+      "source": "main_rationale_545",
       "target": "main_tx_csv_balance_series",
       "confidence_score": 1.0
     },
@@ -6184,9 +6195,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L581",
+      "source_location": "L583",
       "weight": 1.0,
-      "source": "main_rationale_581",
+      "source": "main_rationale_583",
       "target": "main_open_scrips_from_transaction_records",
       "confidence_score": 1.0
     },
@@ -6194,9 +6205,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L591",
+      "source_location": "L593",
       "weight": 1.0,
-      "source": "main_rationale_591",
+      "source": "main_rationale_593",
       "target": "main_find_purchase_script_input",
       "confidence_score": 1.0
     },
@@ -6215,9 +6226,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L614",
+      "source_location": "L616",
       "weight": 1.0,
-      "source": "main_rationale_614",
+      "source": "main_rationale_616",
       "target": "main_clear_purchase_input",
       "confidence_score": 1.0
     },
@@ -6236,9 +6247,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L636",
+      "source_location": "L638",
       "weight": 1.0,
-      "source": "main_rationale_636",
+      "source": "main_rationale_638",
       "target": "main_find_purchase_result_tables",
       "confidence_score": 1.0
     },
@@ -6279,9 +6290,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L684",
+      "source_location": "L686",
       "weight": 1.0,
-      "source": "main_rationale_684",
+      "source": "main_rationale_686",
       "target": "main_scrape_purchase_sources",
       "confidence_score": 1.0
     },
@@ -6333,9 +6344,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L785",
+      "source_location": "L787",
       "weight": 1.0,
-      "source": "main_rationale_785",
+      "source": "main_rationale_787",
       "target": "main_scrape_portfolio_ltp",
       "confidence_score": 1.0
     },
@@ -6365,9 +6376,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L836",
+      "source_location": "L838",
       "weight": 1.0,
-      "source": "main_rationale_836",
+      "source": "main_rationale_838",
       "target": "main_purchase_col_index",
       "confidence_score": 1.0
     },
@@ -6507,9 +6518,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L893",
+      "source_location": "L895",
       "weight": 1.0,
-      "source": "main_rationale_893",
+      "source": "main_rationale_895",
       "target": "main_normalize_purchase_table_df",
       "confidence_score": 1.0
     },
@@ -6528,9 +6539,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L967",
+      "source_location": "L969",
       "weight": 1.0,
-      "source": "main_rationale_967",
+      "source": "main_rationale_969",
       "target": "main_purchase_tx_date_index",
       "confidence_score": 1.0
     },
@@ -6560,9 +6571,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L1016",
+      "source_location": "L1018",
       "weight": 1.0,
-      "source": "main_rationale_1016",
+      "source": "main_rationale_1018",
       "target": "main_finalize_purchase_sources_rows",
       "confidence_score": 1.0
     },
@@ -6592,9 +6603,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L1037",
+      "source_location": "L1039",
       "weight": 1.0,
-      "source": "main_rationale_1037",
+      "source": "main_rationale_1039",
       "target": "main_scrapererror",
       "confidence_score": 1.0
     },
@@ -6689,9 +6700,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L1046",
+      "source_location": "L1048",
       "weight": 1.0,
-      "source": "main_rationale_1046",
+      "source": "main_rationale_1048",
       "target": "main_async_run_scraper",
       "confidence_score": 1.0
     },
@@ -6721,9 +6732,9 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "main.py",
-      "source_location": "L1248",
+      "source_location": "L1250",
       "weight": 1.0,
-      "source": "main_rationale_1248",
+      "source": "main_rationale_1250",
       "target": "main_async_run_asba_apply",
       "confidence_score": 1.0
     },
@@ -7352,9 +7363,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_53",
-      "target": "scraper_db_fetch_meroshare_credentials",
-      "confidence_score": 1.0
+      "target": "scraper_db_fetch_meroshare_credentials"
     },
     {
       "relation": "rationale_for",
@@ -7362,9 +7373,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_83",
-      "target": "scraper_db_fetch_meroshare_asba_credentials",
-      "confidence_score": 1.0
+      "target": "scraper_db_fetch_meroshare_asba_credentials"
     },
     {
       "relation": "rationale_for",
@@ -7372,9 +7383,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L99",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_99",
-      "target": "scraper_db_list_meroshare_credential_user_ids",
-      "confidence_score": 1.0
+      "target": "scraper_db_list_meroshare_credential_user_ids"
     },
     {
       "relation": "calls",
@@ -7437,9 +7448,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L132",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_132",
-      "target": "scraper_db_canonical_numeric_for_hash",
-      "confidence_score": 1.0
+      "target": "scraper_db_canonical_numeric_for_hash"
     },
     {
       "relation": "calls",
@@ -7458,9 +7469,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L146",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_146",
-      "target": "scraper_db_transaction_line_hash",
-      "confidence_score": 1.0
+      "target": "scraper_db_transaction_line_hash"
     },
     {
       "relation": "calls",
@@ -7556,9 +7567,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L228",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_228",
-      "target": "scraper_db_purchase_line_hash",
-      "confidence_score": 1.0
+      "target": "scraper_db_purchase_line_hash"
     },
     {
       "relation": "calls",
@@ -7577,9 +7588,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L253",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_253",
-      "target": "scraper_db_finalized_purchase_rows_to_payload",
-      "confidence_score": 1.0
+      "target": "scraper_db_finalized_purchase_rows_to_payload"
     },
     {
       "relation": "rationale_for",
@@ -7587,9 +7598,9 @@
       "source_file": "scraper_db.py",
       "source_location": "L306",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "scraper_db_rationale_306",
-      "target": "scraper_db_scrip_ltp_line_hash",
-      "confidence_score": 1.0
+      "target": "scraper_db_scrip_ltp_line_hash"
     },
     {
       "relation": "calls",
@@ -7722,9 +7733,9 @@
       "source_file": "tests/test_ipo_email.py",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tests_test_ipo_email",
-      "target": "tests_test_ipo_email_test_ipo_email_skips_and_sends",
-      "confidence_score": 1.0
+      "target": "tests_test_ipo_email_test_ipo_email_skips_and_sends"
     },
     {
       "relation": "contains",
@@ -11920,5 +11931,5 @@
       "source_file": "README.md"
     }
   ],
-  "built_at_commit": "e00aa851a10538176632511c9de7b11fad60d2e7"
+  "built_at_commit": "8ade12c3df8e46fcc6681e4f9d5f46a6c9f433da"
 }

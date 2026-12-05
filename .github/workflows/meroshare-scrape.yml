@@ -22,6 +22,11 @@ on:
     # push:
     #     branches: [main]
     workflow_dispatch:
+        inputs:
+            test_email_username:
+                description: "MeroShare username: only send a test IPO email (no scrape/apply). Leave blank for a normal run."
+                required: false
+                default: ""
 
 concurrency:
     group: meroshare-scrape
@@ -79,5 +84,11 @@ jobs:
                   ENCRYPTION_KEY: ${{ secrets.ENCRYPTION_KEY }}
                   SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
                   SENDGRID_FROM_EMAIL: ${{ secrets.SENDGRID_FROM_EMAIL }}
+                  TEST_EMAIL_USERNAME: ${{ inputs.test_email_username }}
               shell: bash
-              run: python main.py --all-credential-users 2>&1 | tee output.log
+              run: |
+                  if [ -n "$TEST_EMAIL_USERNAME" ]; then
+                    python main.py --test-email "$TEST_EMAIL_USERNAME"
+                  else
+                    python main.py --all-credential-users 2>&1 | tee output.log
+                  fi

@@ -37,12 +37,12 @@ ProgressCallback = Callable[[int, str], None]
 ASBA_KITTA = 20  # units applied per IPO
 
 
-def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) -> None:
+def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) -> bool:
     """One SendGrid email per run listing applied IPOs. Never raises: no email/key = skip."""
     key = os.environ.get("SENDGRID_API_KEY", "").strip()
     frm = os.environ.get("SENDGRID_FROM_EMAIL", "").strip()
     if not (to and companies and key and frm):
-        return
+        return False
     lines = "\n".join(f"- {c}: {kitta} units" for c in companies)
     try:
         r = httpx.post(
@@ -63,8 +63,10 @@ def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) 
         )
         r.raise_for_status()
         logger.info("[info] IPO email sent (%s application(s))", len(companies))
+        return True
     except Exception as e:
         logger.warning("[warn] IPO email failed (applications unaffected): %s", e)
+        return False
 
 
 def _emit_progress(
@@ -1382,6 +1384,11 @@ def main():
         action="store_true",
         help="Run the scraper once for each user_id in meroshare_credentials",
     )
+    scope.add_argument(
+        "--test-email",
+        metavar="USERNAME",
+        help="Send a test IPO email to this MeroShare username's notify_email (no MeroShare login)",
+    )
     parser.add_argument(
         "--no-headless",
         action="store_true",
@@ -1401,6 +1408,25 @@ def main():
         stream=sys.stderr,
         force=True,
     )
+
+    if args.test_email:
+        from supabase_client import supabase
+
+        rows = (
+            supabase.table("meroshare_credentials")
+            .select("notify_email")
+            .eq("username", args.test_email)
+            .execute()
+            .data
+        )
+        to = rows[0].get("notify_email") if rows else None
+        if not to:
+            logger.error("[error] No notify_email saved for username %s", args.test_email)
+            sys.exit(1)
+        if not send_ipo_applied_email(to, ["TEST Company Ltd"], ASBA_KITTA):
+            logger.error("[error] Test email not sent (check SENDGRID_* secrets)")
+            sys.exit(1)
+        return
 
     headless = not args.no_headless
     runner = run_asba_apply if args.asba else run_scraper
