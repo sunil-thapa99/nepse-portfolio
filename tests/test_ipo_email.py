@@ -20,6 +20,10 @@ def test_ipo_email_skips_and_sends(monkeypatch):
     body = calls[0]["json"]
     assert body["personalizations"][0]["to"][0]["email"] == "u@x.com"
     assert "ABC Ltd: 20 units" in body["content"][0]["value"]
+    assert "XYZ Hydro" in body["content"][1]["value"]
+
+    main.send_ipo_applied_email("u@x.com", ["<b>&Co"], 20)
+    assert "&lt;b&gt;&amp;Co" in calls[-1]["json"]["content"][1]["value"]  # escaped
 
     monkeypatch.setattr(main.httpx, "post", lambda *a, **k: 1 / 0)
     main.send_ipo_applied_email("u@x.com", ["ABC Ltd"], 20)  # must not raise

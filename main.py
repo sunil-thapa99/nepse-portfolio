@@ -1,6 +1,7 @@
 import argparse
 import asyncio
 import datetime as dt
+import html
 import io
 import logging
 import os
@@ -44,6 +45,29 @@ def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) 
     if not (to and companies and key and frm):
         return False
     lines = "\n".join(f"- {c}: {kitta} units" for c in companies)
+    rows = "".join(
+        f'<tr><td style="padding:12px 16px;border-top:1px solid #eef0f3;color:#111827">{html.escape(c)}</td>'
+        f'<td style="padding:12px 16px;border-top:1px solid #eef0f3;text-align:right;color:#111827;'
+        f'font-weight:600">{kitta} units</td></tr>'
+        for c in companies
+    )
+    when = dt.datetime.now().strftime("%b %d, %Y")
+    html_body = f"""<!DOCTYPE html><html><body style="margin:0;padding:24px;background:#f4f5f7;
+font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<table role="presentation" width="100%" style="max-width:520px;margin:0 auto;background:#fff;
+border-radius:12px;border-collapse:separate;overflow:hidden;border:1px solid #e5e7eb">
+<tr><td style="background:#0f766e;padding:20px 24px;color:#fff">
+<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85">MeroShare ASBA</div>
+<div style="font-size:20px;font-weight:700;margin-top:4px">IPO application submitted</div></td></tr>
+<tr><td style="padding:20px 24px 8px;color:#374151;font-size:14px">
+{len(companies)} application(s) submitted on {when}.</td></tr>
+<tr><td style="padding:8px 8px 16px"><table role="presentation" width="100%" style="border-collapse:collapse;font-size:14px">
+<tr><th align="left" style="padding:8px 16px;color:#6b7280;font-size:12px;font-weight:600">Company</th>
+<th align="right" style="padding:8px 16px;color:#6b7280;font-size:12px;font-weight:600">Applied</th></tr>
+{rows}</table></td></tr>
+<tr><td style="padding:16px 24px;background:#f9fafb;color:#6b7280;font-size:12px">
+Check allotment status in MeroShare once results are published.</td></tr>
+</table></body></html>"""
     try:
         r = httpx.post(
             "https://api.sendgrid.com/v3/mail/send",
@@ -56,7 +80,8 @@ def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) 
                     {
                         "type": "text/plain",
                         "value": f"MeroShare ASBA applications submitted:\n\n{lines}\n",
-                    }
+                    },
+                    {"type": "text/html", "value": html_body},
                 ],
             },
             timeout=30,
