@@ -9,7 +9,7 @@ import { apiUrl } from "../lib/apiUrl";
 import { supabase } from "../lib/supabaseClient";
 import { PasswordInput } from "./PasswordInput";
 
-type SavedRow = { username: string; dp_id: string; crn: string };
+type SavedRow = { username: string; dp_id: string; crn: string; notify_email: string };
 
 function formatFastApiDetail(detail: unknown): string {
   if (typeof detail === "string") return detail;
@@ -54,6 +54,7 @@ export function MeroshareCredentials() {
   const [password, setPassword] = useState("");
   const [dpId, setDpId] = useState("");
   const [crn, setCrn] = useState("");
+  const [notifyEmail, setNotifyEmail] = useState("");
   const [transactionPin, setTransactionPin] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
@@ -74,7 +75,7 @@ export function MeroshareCredentials() {
     setLoadError(null);
     const { data, error } = await supabase
       .from("meroshare_credentials")
-      .select("username, dp_id, crn")
+      .select("username, dp_id, crn, notify_email")
       .maybeSingle();
     setLoadingRow(false);
     if (error) {
@@ -87,7 +88,9 @@ export function MeroshareCredentials() {
         username: data.username,
         dp_id: data.dp_id,
         crn: typeof data.crn === "string" ? data.crn : "",
+        notify_email: data.notify_email ?? "",
       });
+      setNotifyEmail(data.notify_email ?? "");
       setUsername(data.username);
       setDpId(data.dp_id);
       setCrn(typeof data.crn === "string" ? data.crn : "");
@@ -98,6 +101,7 @@ export function MeroshareCredentials() {
       setUsername("");
       setDpId("");
       setCrn("");
+      setNotifyEmail("");
     }
     setPassword("");
     setTransactionPin("");
@@ -115,6 +119,7 @@ export function MeroshareCredentials() {
       setUsername("");
       setDpId("");
       setCrn("");
+      setNotifyEmail("");
       setPassword("");
       setTransactionPin("");
       setShowPassword(false);
@@ -149,6 +154,7 @@ export function MeroshareCredentials() {
         username: username.trim(),
         dp_id: dpId.trim(),
         crn: crn.trim(),
+        notify_email: notifyEmail.trim(),
       };
       if (password.trim()) body.password = password;
       if (transactionPin.trim()) body.transaction_pin = transactionPin;
@@ -225,6 +231,7 @@ export function MeroshareCredentials() {
               setUsername(saved.username);
               setDpId(saved.dp_id);
               setCrn(saved.crn);
+              setNotifyEmail(saved.notify_email);
               setPassword("");
               setTransactionPin("");
               setShowPassword(false);
@@ -314,6 +321,20 @@ export function MeroshareCredentials() {
               showPassword={showTransactionPin}
               onToggleShow={() => setShowTransactionPin((s) => !s)}
               inputClassName="w-full rounded-lg border border-slate-600 bg-surface-overlay px-3 py-2 pr-10 text-slate-100 outline-none ring-accent/30 focus:border-accent focus:ring-2"
+            />
+          </div>
+          <div>
+            <label htmlFor="ms-email" className="block text-sm font-medium text-slate-300">
+              Notification email <span className="text-slate-500">(optional)</span>
+            </label>
+            <input
+              id="ms-email"
+              type="email"
+              autoComplete="email"
+              value={notifyEmail}
+              onChange={(e) => setNotifyEmail(e.target.value)}
+              placeholder="Get an email after each IPO application"
+              className="mt-1 w-full rounded-lg border border-slate-600 bg-surface-overlay px-3 py-2 text-slate-100 outline-none ring-accent/30 focus:border-accent focus:ring-2"
             />
           </div>
           {submitError && (

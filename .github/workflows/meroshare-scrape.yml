@@ -77,4 +77,7 @@ jobs:
                   SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
                   SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
                   ENCRYPTION_KEY: ${{ secrets.ENCRYPTION_KEY }}
+                  SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+                  SENDGRID_FROM_EMAIL: ${{ secrets.SENDGRID_FROM_EMAIL }}
+              shell: bash
               run: python main.py --all-credential-users 2>&1 | tee output.log

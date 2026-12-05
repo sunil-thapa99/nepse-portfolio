@@ -223,6 +223,7 @@ class MeroshareCredentialsBody(BaseModel):
     dp_id: str = Field(..., min_length=1)
     crn: str = Field(..., min_length=1)
     transaction_pin: str | None = None
+    notify_email: str | None = Field(None, max_length=254, pattern=r"^$|^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 
 app = FastAPI(title="nepse-portfolio API")
@@ -331,6 +332,7 @@ def post_meroshare_credentials(
                 "dp_id": body.dp_id.strip(),
                 "crn": body.crn.strip(),
                 "transaction_pin_encrypted": pin_encrypted,
+                "notify_email": (body.notify_email or "").strip() or None,
             },
             on_conflict="user_id",
         ).execute()

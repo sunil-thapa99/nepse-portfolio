@@ -1,12 +1,10 @@
 {
-  "0": "Auth & Credentials UI",
   "1": "Portfolio Holdings Views",
   "2": "Playwright Scraper Core",
   "3": "Credential Crypto & DB Upsert",
   "4": "Frontend Dependencies",
   "5": "Project Config & Docs",
   "6": "FastAPI Backend Endpoints",
-  "7": "Transaction Parsing & Mapping",
   "8": "TypeScript Config",
   "9": "Purchase Normalization Tests",
   "10": "Supabase Client",
@@ -21,7 +19,6 @@
   "19": "Tailwind Config",
   "20": "Vitest Config",
   "21": "Community 21",
-  "22": "Community 22",
   "23": "Community 23",
   "24": "Community 24",
   "25": "Community 25"

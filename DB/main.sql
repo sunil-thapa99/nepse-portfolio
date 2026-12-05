@@ -9,6 +9,7 @@ create table meroshare_credentials (
   dp_id text not null,
   crn text,
   transaction_pin_encrypted text,
+  notify_email text,
   created_at timestamptz default now(),
   updated_at timestamptz default now()
 );

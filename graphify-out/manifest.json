@@ -80,8 +80,8 @@
     "semantic_hash": "c6b176350b1c39642e51d40382607b78"
   },
   "DB/main.sql": {
-    "mtime": 1781469232.52103,
-    "ast_hash": "5b852e18ffd0b9105145ad9f5f716b33",
+    "mtime": 1796433923.3638625,
+    "ast_hash": "e1c27b988092ae5223d3a414cf3a580f",
     "semantic_hash": ""
   },
   "DB/migrations/002_scraper_upsert.sql": {
@@ -105,13 +105,13 @@
     "semantic_hash": "fe43a35d6f233723f28728a55ebb8959"
   },
   "api_app.py": {
-    "mtime": 1781741126.3943405,
-    "ast_hash": "29767c982c9dafdfd59dcd02708a2332",
+    "mtime": 1796433923.3636403,
+    "ast_hash": "7ed1e2681669ac88edd9040e76744797",
     "semantic_hash": ""
   },
   "main.py": {
-    "mtime": 1781802401.9461195,
-    "ast_hash": "fdce37f56e21041c61566432cdeb23eb",
+    "mtime": 1796433926.4175022,
+    "ast_hash": "0559e542e7811b5072338b5960623c3d",
     "semantic_hash": ""
   },
   "meroshare_crypto.py": {
@@ -120,8 +120,8 @@
     "semantic_hash": ""
   },
   "scraper_db.py": {
-    "mtime": 1781469236.682101,
-    "ast_hash": "43f3243aef8fecfc0726d61b7ab39d6c",
+    "mtime": 1796433923.3633268,
+    "ast_hash": "fa8dd74575882392fd79002c6d6d3cbc",
     "semantic_hash": ""
   },
   "supabase_client.py": {
@@ -135,8 +135,8 @@
     "semantic_hash": "7b14823cbfdb63a79fdd430b73e512d0"
   },
   "web/package.json": {
-    "mtime": 1781902134.8346405,
-    "ast_hash": "6514c6aaea556d5664487b5b6b647acf",
+    "mtime": 1792861426.0262911,
+    "ast_hash": "58cb28dd8d3aadac9749d9575cdcf2de",
     "semantic_hash": ""
   },
   "web/postcss.config.js": {
@@ -160,8 +160,8 @@
     "semantic_hash": "0ab2c0068fa04f9872c13b38b469c9e9"
   },
   "web/src/components/MeroshareCredentials.tsx": {
-    "mtime": 1781469855.889743,
-    "ast_hash": "424c67ab860e7819214fcd928a23fa44",
+    "mtime": 1796433934.3509984,
+    "ast_hash": "3a0f9a300d78295b4d5f8f338b987fd8",
     "semantic_hash": ""
   },
   "web/src/components/PasswordInput.tsx": {
@@ -345,9 +345,9 @@
     "semantic_hash": "df4baf75db3e1ab2105136780ea7bb6e"
   },
   ".github/workflows/meroshare-scrape.yml": {
-    "mtime": 1775499128.5436122,
-    "ast_hash": "21df4cf76bf11e9f88b1a4fec9eb1096",
-    "semantic_hash": "21df4cf76bf11e9f88b1a4fec9eb1096"
+    "mtime": 1796433923.3642182,
+    "ast_hash": "eb6d181b7d1e2b61b7c4e99fdacbcf9a",
+    "semantic_hash": ""
   },
   "README.md": {
     "mtime": 1781741125.7530696,
@@ -355,9 +355,9 @@
     "semantic_hash": ""
   },
   "render.yaml": {
-    "mtime": 1775333039.545737,
-    "ast_hash": "43d8608d262b94bf8e82627ebdf9231d",
-    "semantic_hash": "43d8608d262b94bf8e82627ebdf9231d"
+    "mtime": 1796433923.36457,
+    "ast_hash": "3ec7bbb1bbcd0a9ad3c280d14bd46cec",
+    "semantic_hash": ""
   },
   "web/index.html": {
     "mtime": 1774674530.7422569,
@@ -387,6 +387,16 @@
   "RUNBOOK.md": {
     "mtime": 1787704683.290664,
     "ast_hash": "82687f230dfb8e898cae91fe7e23c3e3",
+    "semantic_hash": ""
+  },
+  "DB/migrations/007_notify_email.sql": {
+    "mtime": 1796433923.363937,
+    "ast_hash": "7251c790e41277d87530fb53c61999d7",
+    "semantic_hash": ""
+  },
+  "tests/test_ipo_email.py": {
+    "mtime": 1796433942.774604,
+    "ast_hash": "3ddd0e5334c311d05cc3bae50d4a0ade",
     "semantic_hash": ""
   }
 }

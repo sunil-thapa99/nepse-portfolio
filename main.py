@@ -12,6 +12,7 @@ import time
 from collections import defaultdict
 from typing import Callable, Dict, List, Optional, Set, Tuple
 
+import httpx
 import pandas as pd
 from dotenv import load_dotenv
 from playwright.async_api import BrowserContext, Page, TimeoutError as PWTimeoutError, async_playwright
@@ -33,6 +34,37 @@ load_dotenv()
 logger = logging.getLogger(__name__)
 
 ProgressCallback = Callable[[int, str], None]
+ASBA_KITTA = 20  # units applied per IPO
+
+
+def send_ipo_applied_email(to: Optional[str], companies: List[str], kitta: int) -> None:
+    """One SendGrid email per run listing applied IPOs. Never raises: no email/key = skip."""
+    key = os.environ.get("SENDGRID_API_KEY", "").strip()
+    frm = os.environ.get("SENDGRID_FROM_EMAIL", "").strip()
+    if not (to and companies and key and frm):
+        return
+    lines = "\n".join(f"- {c}: {kitta} units" for c in companies)
+    try:
+        r = httpx.post(
+            "https://api.sendgrid.com/v3/mail/send",
+            headers={"Authorization": f"Bearer {key}"},
+            json={
+                "personalizations": [{"to": [{"email": to}]}],
+                "from": {"email": frm},
+                "subject": f"IPO applied: {', '.join(companies)}",
+                "content": [
+                    {
+                        "type": "text/plain",
+                        "value": f"MeroShare ASBA applications submitted:\n\n{lines}\n",
+                    }
+                ],
+            },
+            timeout=30,
+        )
+        r.raise_for_status()
+        logger.info("[info] IPO email sent (%s application(s))", len(companies))
+    except Exception as e:
+        logger.warning("[warn] IPO email failed (applications unaffected): %s", e)
 
 
 def _emit_progress(
@@ -319,10 +351,10 @@ async def apply_asba_ipo_listings(
     *,
     crn: str,
     transaction_pin: str,
-    applied_kitta: int = 20,
+    applied_kitta: int = ASBA_KITTA,
     progress_callback: Optional[ProgressCallback] = None,
-) -> int:
-    """Apply for every IPO listing on the ASBA page. Returns count of applications submitted."""
+) -> List[str]:
+    """Apply for every IPO listing on the ASBA page. Returns company names applied for."""
     await _ensure_asba_list_page(page)
 
     listings = page.locator(".company-list")
@@ -330,18 +362,18 @@ async def apply_asba_ipo_listings(
         await listings.first.wait_for(state="attached", timeout=15_000)
     except PWTimeoutError:
         logger.info("[info] No ASBA company list found")
-        return 0
+        return []
 
     listing_count = await listings.count()
     if listing_count == 0:
         logger.info("[info] No ASBA company list found")
-        return 0
+        return []
 
     logger.info("[info] ASBA company list: found %s listing(s)", listing_count)
     if listing_count == 0:
-        return 0
+        return []
 
-    applied = 0
+    applied: List[str] = []
     ipo_total = 0
     for i in range(listing_count):
         listing = listings.nth(i)
@@ -355,7 +387,7 @@ async def apply_asba_ipo_listings(
 
     if ipo_total == 0:
         logger.info("[info] No IPO listings found on ASBA page")
-        return 0
+        return []
 
     processed = 0
     for i in range(listing_count):
@@ -373,6 +405,12 @@ async def apply_asba_ipo_listings(
             continue
 
         processed += 1
+        name_el = listing.locator(".company-name").first
+        company = (
+            (await name_el.inner_text()).strip().splitlines()[0]
+            if await name_el.count()
+            else ""
+        ) or f"IPO listing {processed}"
         _emit_progress(
             progress_callback,
             40 + int(processed * 50 / max(ipo_total, 1)),
@@ -413,8 +451,13 @@ async def apply_asba_ipo_listings(
                 transaction_pin=transaction_pin,
                 applied_kitta=applied_kitta,
             )
-            applied += 1
-            logger.info("[info] ASBA IPO application submitted (%s/%s)", applied, ipo_total)
+            applied.append(company)
+            logger.info(
+                "[info] ASBA IPO application submitted for %s (%s/%s)",
+                company,
+                len(applied),
+                ipo_total,
+            )
         except Exception as e:
             logger.warning("[warn] ASBA IPO apply failed for listing %s: %s", i + 1, e)
         finally:
@@ -1175,8 +1218,9 @@ async def async_run_scraper(
                         )
                         logger.info(
                             "[info] ASBA apply after scrape: %s application(s) submitted",
-                            applied,
+                            len(applied),
                         )
+                        send_ipo_applied_email(creds.notify_email, applied, ASBA_KITTA)
                     except Exception as e:
                         logger.warning(
                             "[warn] ASBA apply after scrape failed (scrape data saved): %s",
@@ -1255,11 +1299,14 @@ async def async_run_asba_apply(
                     transaction_pin=creds.transaction_pin or "",
                     progress_callback=progress_callback,
                 )
-                logger.info("[info] ASBA apply finished: %s application(s) submitted", applied)
+                logger.info(
+                    "[info] ASBA apply finished: %s application(s) submitted", len(applied)
+                )
+                send_ipo_applied_email(creds.notify_email, applied, ASBA_KITTA)
                 _emit_progress(
                     progress_callback,
                     100,
-                    f"Completed ({applied} IPO application(s) submitted)",
+                    f"Completed ({len(applied)} IPO application(s) submitted)",
                 )
             finally:
                 await browser.close()
@@ -1290,13 +1337,27 @@ def run_scraper(
     headless: bool = True,
     progress_callback: Optional[ProgressCallback] = None,
 ) -> None:
-    asyncio.run(
-        async_run_scraper(
-            user_id,
-            headless=headless,
-            progress_callback=progress_callback,
+    try:
+        asyncio.run(
+            async_run_scraper(
+                user_id,
+                headless=headless,
+                progress_callback=progress_callback,
+            )
         )
-    )
+    except Exception as e:
+        # A broken transaction scrape must not cost the user an IPO: ASBA runs last in
+        # the scrape, so retry it alone. Login failures would just fail again; skip those.
+        if "Login failed" in str(e):
+            raise
+        logger.warning(
+            "[warn] Scrape failed for user_id=%s (%s); trying ASBA apply alone", user_id, e
+        )
+        try:
+            run_asba_apply(user_id, headless=headless)
+        except Exception as asba_err:
+            logger.warning("[warn] ASBA-only fallback failed: %s", asba_err)
+        raise
 
 
 def main():

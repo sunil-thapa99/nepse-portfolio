@@ -24,3 +24,7 @@ services:
         sync: false
       - key: ENCRYPTION_KEY
         sync: false
+      - key: SENDGRID_API_KEY
+        sync: false
+      - key: SENDGRID_FROM_EMAIL
+        sync: false

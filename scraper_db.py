@@ -46,13 +46,14 @@ class MeroshareCredentials(NamedTuple):
     dp_id: str
     crn: Optional[str]
     transaction_pin: Optional[str]
+    notify_email: Optional[str] = None
 
 
 def fetch_meroshare_credentials(user_id: str) -> MeroshareCredentials:
     """Return MeroShare login and ASBA fields. Raises on missing row."""
     res = (
         supabase.table("meroshare_credentials")
-        .select("username,password_encrypted,dp_id,crn,transaction_pin_encrypted")
+        .select("username,password_encrypted,dp_id,crn,transaction_pin_encrypted,notify_email")
         .eq("user_id", user_id)
         .limit(1)
         .execute()
@@ -74,6 +75,7 @@ def fetch_meroshare_credentials(user_id: str) -> MeroshareCredentials:
         dp_id=row["dp_id"],
         crn=crn,
         transaction_pin=transaction_pin,
+        notify_email=(row.get("notify_email") or "").strip() or None,
     )
 
 
